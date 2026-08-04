@@ -2,8 +2,9 @@
 
 A small, quiet task list. Three states, one list, no accounts.
 
-This repo is the companion project for the Frontend Hire course **Set Up Your First AI
-Teammate with Claude Code Routines**. It is deliberately a real, working, boring codebase:
+This repo is the companion project for the Frontend Hire course
+[**Set Up Your First AI Teammate with Claude Code Routines**](https://frontendhire.com/learn/ai/courses/your-first-ai-teammate/overview).
+It is deliberately a real, working, boring codebase:
 the point of the course is not the app, it is the factory you build around it. Two Claude
 Code Routines triage and implement issues here while you sleep, and you are the only merge
 gate.
@@ -56,8 +57,9 @@ Create the labels once:
 ./scripts/bootstrap-labels.sh
 ```
 
-Then create the two routines with `/schedule` in any Claude Code session; the course page has
-both prompts. To give the factory something to chew on, file the starter issues in
+Then create the two routines with `/schedule` in any Claude Code session;
+[the course page](https://frontendhire.com/learn/ai/courses/your-first-ai-teammate/overview)
+has both prompts. To give the factory something to chew on, file the starter issues in
 [`.github/seed-issues/`](./.github/seed-issues):
 
 ```bash
