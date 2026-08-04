@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Getting started &middot; Godwit docs</title>
+  </head>
+  <body>
+    <div class="layout">
+      <nav aria-label="Documentation" class="sidebar">
+        <a class="wordmark" href="/">Godwit docs</a>
+        <div id="sidebar"></div>
+      </nav>
+
+      <article>
+        <h1>Getting started</h1>
+        <p class="lede">Run the whole monorepo, or just the app.</p>
+
+        <h2>Install</h2>
+        <p>Godwit uses Vite+ as its single toolchain. Install dependencies with:</p>
+        <pre><code>vp install</code></pre>
+
+        <h2>Run an app</h2>
+        <p>Each app runs on its own port:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>App</th>
+              <th>Command</th>
+              <th>Port</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Task app</td>
+              <td><code>vp run web#dev</code></td>
+              <td>5173</td>
+            </tr>
+            <tr>
+              <td>Marketing site</td>
+              <td><code>vp run marketing#dev</code></td>
+              <td>5174</td>
+            </tr>
+            <tr>
+              <td>Docs</td>
+              <td><code>vp run docs#dev</code></td>
+              <td>5175</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Check your work</h2>
+        <p>
+          One command formats, lints, and type-checks the whole workspace; a second runs every test:
+        </p>
+        <pre><code>vp check
+vp run -r test</code></pre>
+      </article>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

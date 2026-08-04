@@ -1,0 +1,32 @@
+name: Feature request
+description: Something Godwit should do and does not.
+labels: ["needs-triage"]
+body:
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where
+      options:
+        - Task app (apps/web)
+        - Marketing site (apps/marketing)
+        - Docs (apps/docs)
+        - Core domain (packages/core)
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What is annoying today? Describe the situation, not the solution.
+    validations:
+      required: true
+
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What "done" would look like
+      description: How would you check this actually worked?
+    validations:
+      required: false

@@ -1,0 +1,20 @@
+name: Apply needs-triage
+
+# The issue forms already carry needs-triage. This catches everything else:
+# blank issues, issues opened from the API, and issues opened by an agent.
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    if: ${{ github.event.issue.labels[0] == null }}
+    steps:
+      - env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE: ${{ github.event.issue.html_url }}
+        run: gh issue edit "$ISSUE" --add-label needs-triage

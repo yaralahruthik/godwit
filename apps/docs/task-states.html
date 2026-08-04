@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task states &middot; Godwit docs</title>
+  </head>
+  <body>
+    <div class="layout">
+      <nav aria-label="Documentation" class="sidebar">
+        <a class="wordmark" href="/">Godwit docs</a>
+        <div id="sidebar"></div>
+      </nav>
+
+      <article>
+        <h1>Task states</h1>
+        <p class="lede">Three states, one direction, no configuration.</p>
+
+        <p>
+          Every task is in exactly one of three states. Clicking the state pill on a task advances
+          it to the next one and wraps around at the end:
+        </p>
+        <pre><code>todo -> doing -> done -> todo</code></pre>
+
+        <table>
+          <thead>
+            <tr>
+              <th>State</th>
+              <th>Means</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>todo</code></td>
+              <td>Captured, not started. Every new task starts here.</td>
+            </tr>
+            <tr>
+              <td><code>doing</code></td>
+              <td>In progress right now.</td>
+            </tr>
+            <tr>
+              <td><code>done</code></td>
+              <td>Finished. Still on the list until you delete it.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Where this lives in the code</h2>
+        <p>
+          The states and the transition are defined once, in <code>@godwit/core</code>, and both the
+          app and these docs describe that one definition. See
+          <code>packages/core/src/types.ts</code> for the states and
+          <code>packages/core/src/task.ts</code> for <code>advanceStatus</code>.
+        </p>
+      </article>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

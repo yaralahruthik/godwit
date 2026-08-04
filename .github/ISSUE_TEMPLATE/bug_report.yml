@@ -1,0 +1,43 @@
+name: Bug report
+description: Something in Godwit behaves incorrectly.
+labels: ["needs-triage"]
+body:
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where
+      description: Which part of the monorepo is affected?
+      options:
+        - Task app (apps/web)
+        - Marketing site (apps/marketing)
+        - Docs (apps/docs)
+        - Core domain (packages/core)
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happens
+    attributes:
+      label: What happens
+      description: The behaviour you actually see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run `vp run web#dev`
+        2. Add a task called "  spaced  "
+        3. Reload the page
+    validations:
+      required: false
