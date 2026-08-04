@@ -1,0 +1,19 @@
+README.md
+  s_5ccdd00b300b2b::t_3df9b6f565d486 5-7,60-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "10f92504270c943f854ff56fdde29e5488a69c9f",
+  "prompts": {},
+  "sessions": {
+    "s_5ccdd00b300b2b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_5ccdd00b300b2b",
+        "model": "unknown"
+      },
+      "human_author": "yaralahruthik <yaralahruthikreddy@gmail.com>"
+    }
+  }
+}
