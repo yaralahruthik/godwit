@@ -1,0 +1,137 @@
+.github/ISSUE_TEMPLATE/bug_report.yml
+  s_b6c54508874ce6::t_4865c34865f0b6 1-43
+.github/ISSUE_TEMPLATE/config.yml
+  s_b6c54508874ce6::t_ee020e9a1f8880 1
+.github/ISSUE_TEMPLATE/feature_request.yml
+  s_b6c54508874ce6::t_e2f30dfd479316 1-32
+.github/seed-issues/01-title-whitespace.md
+  s_b6c54508874ce6::t_25f66969973179 1-17
+.github/seed-issues/02-clear-completed.md
+  s_b6c54508874ce6::t_a1d565d2a099fe 1-10
+.github/seed-issues/03-docs-broken-link.md
+  s_b6c54508874ce6::t_fe823a8d7c370b 1-16
+.github/seed-issues/04-feels-slow.md
+  s_b6c54508874ce6::t_8f758d018dbc22 1-8
+.github/seed-issues/05-share-with-teammate.md
+  s_b6c54508874ce6::t_0e56fade318a3c 1-10
+.github/seed-issues/README.md
+  s_b6c54508874ce6::t_4ff9f428542561 1-17
+.github/seed-issues/spares/06-footer-year.md
+  s_b6c54508874ce6::t_67d750c9143039 1-5
+.github/seed-issues/spares/07-status-counts.md
+  s_b6c54508874ce6::t_893f2f8ac0c940 1-7
+.github/workflows/ci.yml
+  s_b6c54508874ce6::t_ea7bd4386f9b7f 1-34
+.github/workflows/needs-triage.yml
+  s_b6c54508874ce6::t_812512d89571ff 1-20
+.gitignore
+  s_b6c54508874ce6::t_cca3fde3c7d6d7 1-33
+.vite-hooks/pre-commit
+  s_b6c54508874ce6::t_47539da8d0475e 1
+CLAUDE.md
+  s_b6c54508874ce6::t_e6056053cc05ef 1-98
+README.md
+  s_b6c54508874ce6::t_dd935e3a76648e 1-68
+apps/docs/getting-started.html
+  s_b6c54508874ce6::t_98f067c1feef77 1-63
+apps/docs/index.html
+  s_b6c54508874ce6::t_2c29952ef32932 1-42
+apps/docs/package.json
+  s_b6c54508874ce6::t_97a9d615610630 1-16
+apps/docs/src/main.ts
+  s_b6c54508874ce6::t_1b7ef42d5b2dc6 1-26
+apps/docs/src/nav.ts
+  s_b6c54508874ce6::t_d8eb3a0ca19df6 1-15
+apps/docs/src/styles.css
+  s_b6c54508874ce6::t_be69594a07e159 1-149
+apps/docs/task-states.html
+  s_b6c54508874ce6::t_f99b0a48452974 1-60
+apps/docs/tsconfig.json
+  s_b6c54508874ce6::t_d508a644ad186d 1-20
+apps/docs/vite.config.ts
+  s_b6c54508874ce6::t_f5e5197085cc91 1-17
+apps/marketing/index.html
+  s_b6c54508874ce6::t_0f89f15e536cba 1-60
+apps/marketing/package.json
+  s_b6c54508874ce6::t_7cc95a4346de00 1-15
+apps/marketing/src/main.ts
+  s_b6c54508874ce6::t_58f0468b23cf0f 1-16
+apps/marketing/src/styles.css
+  s_b6c54508874ce6::t_3221d9aeadcb15 1-171
+apps/marketing/tsconfig.json
+  s_b6c54508874ce6::t_da906a143aa6af 1-20
+apps/marketing/vite.config.ts
+  s_b6c54508874ce6::t_a6b8e158293d52 1-5
+apps/web/index.html
+  s_b6c54508874ce6::t_88110459e2e17b 1-13
+apps/web/package.json
+  s_b6c54508874ce6::t_31d02603aa00ef 1-23
+apps/web/src/app.tsx
+  s_b6c54508874ce6::t_aec6de2f2db087 1-27
+apps/web/src/components/filter-tabs.tsx
+  s_b6c54508874ce6::t_d10b50bcbcced9 1-32
+apps/web/src/components/task-form.tsx
+  s_b6c54508874ce6::t_98e5e85d3e19d1 1-34
+apps/web/src/components/task-list.tsx
+  s_b6c54508874ce6::t_45181b31ed0bdb 1-45
+apps/web/src/main.tsx
+  s_b6c54508874ce6::t_96de9b09dda544 1-13
+apps/web/src/styles.css
+  s_b6c54508874ce6::t_7db0837afb3979 1-203
+apps/web/src/use-tasks.ts
+  s_b6c54508874ce6::t_aa6a9affd3461d 1-59
+apps/web/tsconfig.json
+  s_b6c54508874ce6::t_ca282fb3f5eb8a 1-22
+apps/web/vite.config.ts
+  s_b6c54508874ce6::t_28411a9397db11 1-7
+bun.lock
+  s_b6c54508874ce6::t_36d4ca6ff7e1bc 1-458
+package.json
+  s_b6c54508874ce6::t_2806f40d211510 1-37
+packages/core/package.json
+  s_b6c54508874ce6::t_74b3385b434769 1-18
+packages/core/src/collection.ts
+  s_b6c54508874ce6::t_64970a28956f62 1-43
+packages/core/src/index.ts
+  s_b6c54508874ce6::t_b44b9ecee196d6 1-29
+packages/core/src/storage.ts
+  s_b6c54508874ce6::t_986834389cb79d 1-41
+packages/core/src/task.ts
+  s_b6c54508874ce6::t_012a78ecf2d31c 1-55
+packages/core/src/types.ts
+  s_b6c54508874ce6::t_e62f97d3cbbcd5 1-28
+packages/core/tests/collection.test.ts
+  s_b6c54508874ce6::t_b029b591a06217 1-76
+packages/core/tests/storage.test.ts
+  s_b6c54508874ce6::t_0a901a1a381ece 1-37
+packages/core/tests/task.test.ts
+  s_b6c54508874ce6::t_2b52c2a8c133ef 1-76
+packages/core/tsconfig.json
+  s_b6c54508874ce6::t_62cbc985d903e6 1-19
+packages/core/vite.config.ts
+  s_b6c54508874ce6::t_db1741b6814009 1-7
+scripts/bootstrap-labels.sh
+  s_b6c54508874ce6::t_c0f0b167bf69d3 1-39
+scripts/file-seed-issues.sh
+  s_b6c54508874ce6::t_1de88c0f24d9a1 1-36
+tsconfig.json
+  s_b6c54508874ce6::t_e9e5c113518b4d 1-9
+vite.config.ts
+  s_b6c54508874ce6::t_1160d764195472 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "9c0ec45167175e201ede27b83690c0acdb4b8ac6",
+  "prompts": {},
+  "sessions": {
+    "s_b6c54508874ce6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_b6c54508874ce6",
+        "model": "unknown"
+      },
+      "human_author": "yaralahruthik <yaralahruthikreddy@gmail.com>"
+    }
+  }
+}
