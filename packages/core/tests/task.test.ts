@@ -32,6 +32,10 @@ describe("createTask", () => {
     expect(() => task({ title: "" })).toThrow(InvalidTaskTitleError);
     expect(() => task({ title: "   " })).toThrow(InvalidTaskTitleError);
   });
+
+  test("trims leading and trailing whitespace from the title", () => {
+    expect(task({ title: "  Buy milk  " }).title).toBe("Buy milk");
+  });
 });
 
 describe("renameTask", () => {
@@ -44,6 +48,10 @@ describe("renameTask", () => {
 
   test("rejects an empty title", () => {
     expect(() => renameTask(task(), "  ")).toThrow(InvalidTaskTitleError);
+  });
+
+  test("trims leading and trailing whitespace from the title", () => {
+    expect(renameTask(task(), "  Buy milk  ").title).toBe("Buy milk");
   });
 });
 

@@ -19,7 +19,7 @@ export function createTask(input: CreateTaskInput): Task {
   assertUsableTitle(input.title);
   return {
     id: input.id,
-    title: input.title,
+    title: input.title.trim(),
     status: input.status ?? "todo",
     createdAt: input.createdAt,
   };
@@ -27,7 +27,7 @@ export function createTask(input: CreateTaskInput): Task {
 
 export function renameTask(task: Task, title: string): Task {
   assertUsableTitle(title);
-  return { ...task, title };
+  return { ...task, title: title.trim() };
 }
 
 export function setStatus(task: Task, status: TaskStatus): Task {
